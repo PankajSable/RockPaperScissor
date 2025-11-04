@@ -1,0 +1,99 @@
+* {
+margin: 0;
+padding: 0;
+text-align: center;
+}
+.toggle{
+    margin: 0;
+    padding: 3px;
+    background: aliceblue;
+    transition: .5s;
+}
+.btntoggle {
+    width: 60px;
+    height: 25px;
+    border: 0.2rem solid black;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+}
+.btntoggle:before{
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    background-color: black;
+    border-radius: 50%;
+    top: 50%;
+    left: 2px;
+    transform: translateY(-50%);
+    transition: left .5s;
+}
+.btntoggle.active:before{
+    left: 35px;
+    background-color: white;
+}
+.toggle.active{
+    background-color: #030637;
+}
+h1 {
+    background-color: #030637;
+    color: white;
+    height: 4rem;
+    line-height: 5rem;
+}
+.h1light {
+    background-color: white;
+    color: black;    
+
+}
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.choice:hover{
+    cursor: pointer;
+    background-color: #030637;
+}
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 1rem;
+}
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    margin: 1rem;
+    gap: 5rem;
+}
+
+#user-score,#comp-score {
+    font-size: 5rem;
+}
+.msg-container{
+    margin-top: 5rem;
+}
+#msg{
+    
+    background-color: #030637;
+    color: white;
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
